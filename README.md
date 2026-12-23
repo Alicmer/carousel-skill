@@ -87,6 +87,12 @@ Weigh, rinse, bloom, pour, stop.
 
 `SKILL.md` tells Claude Code, Codex, Cursor, and other Agent Skills clients when to use the skill and how to render a set.
 
+## Related projects
+
+- [cover-skill](https://github.com/Alicmer/cover-skill) — single Chinese-typography covers for Xiaohongshu, Douyin, Bilibili, and WeChat.
+- [recap-skill](https://github.com/Alicmer/recap-skill) — notes, Markdown, or CSV turned into a scroll-driven recap page, a long share image, and social cards.
+- [repo-launch-kit](https://github.com/Alicmer/repo-launch-kit) — README banners, social preview cards, a terminal demo GIF, and bilingual launch drafts.
+
 ## License
 
 Code is MIT. Fonts stay under the SIL Open Font License 1.1.
@@ -164,6 +170,12 @@ npm run gallery
 ## Agent Skill
 
 `SKILL.md` 告诉 Claude Code、Codex、Cursor 以及其他 Agent Skills 客户端何时使用这个技能，以及如何渲染整套图文。
+
+## 相关项目
+
+- [cover-skill](https://github.com/Alicmer/cover-skill) — 为小红书、抖音、B站和微信制作单张中文排版封面。
+- [recap-skill](https://github.com/Alicmer/recap-skill) — 把笔记、Markdown 或 CSV 转成滚动驱动的回顾页、长分享图和社交卡片。
+- [repo-launch-kit](https://github.com/Alicmer/repo-launch-kit) — README 横幅、社交预览卡片、终端演示 GIF，以及中英双语发布草稿。
 
 ## 许可证
 
