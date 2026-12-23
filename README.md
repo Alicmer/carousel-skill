@@ -92,6 +92,7 @@ Weigh, rinse, bloom, pour, stop.
 - [cover-skill](https://github.com/Alicmer/cover-skill) — single Chinese-typography covers for Xiaohongshu, Douyin, Bilibili, and WeChat.
 - [recap-skill](https://github.com/Alicmer/recap-skill) — notes, Markdown, or CSV turned into a scroll-driven recap page, a long share image, and social cards.
 - [repo-launch-kit](https://github.com/Alicmer/repo-launch-kit) — README banners, social preview cards, a terminal demo GIF, and bilingual launch drafts.
+- [deck-skill](https://github.com/Alicmer/deck-skill) — a Markdown outline turned into a designed 16:9 slide deck, with PNG slides and a PDF.
 
 ## License
 
@@ -176,6 +177,7 @@ npm run gallery
 - [cover-skill](https://github.com/Alicmer/cover-skill) — 为小红书、抖音、B站和微信制作单张中文排版封面。
 - [recap-skill](https://github.com/Alicmer/recap-skill) — 把笔记、Markdown 或 CSV 转成滚动驱动的回顾页、长分享图和社交卡片。
 - [repo-launch-kit](https://github.com/Alicmer/repo-launch-kit) — README 横幅、社交预览卡片、终端演示 GIF，以及中英双语发布草稿。
+- [deck-skill](https://github.com/Alicmer/deck-skill) — 把一份 Markdown 提纲做成 16:9 演示幻灯片，导出每页 PNG 和整套 PDF。
 
 ## 许可证
 
