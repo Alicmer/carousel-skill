@@ -1,0 +1,29 @@
+{
+  "name": "carousel-skill",
+  "version": "1.0.0",
+  "description": "Turn one outline, notes, or a short article into a Xiaohongshu-style multi-image carousel.",
+  "type": "module",
+  "bin": {
+    "carousel-skill": "./bin/carousel.js"
+  },
+  "scripts": {
+    "demo": "node scripts/demo.mjs",
+    "check": "node scripts/check.mjs",
+    "gallery": "node scripts/gallery.mjs",
+    "render": "node bin/carousel.js render",
+    "test": "node scripts/check.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "carousel",
+    "xiaohongshu",
+    "agent-skill",
+    "slides"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "puppeteer-core": "^24.43.1"
+  }
+}
